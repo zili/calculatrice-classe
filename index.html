@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculatrice</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculatrice">
+    <header>
+      <h1>Calculatrice</h1>
+      <!-- Petit panneau solaire décoratif -->
+      <div class="solaire" aria-hidden="true"></div>
+    </header>
+
+    <div class="ecran" aria-live="polite">
+      <div id="operation" class="operation"></div>
+      <output id="resultat" class="resultat">0</output>
+    </div>
+
+    <div id="clavier" class="clavier">
+      <button type="button" class="effacer" data-action="vider" aria-label="Tout effacer">AC</button>
+      <button type="button" class="fonction" data-action="retour" aria-label="Effacer le dernier chiffre">⌫</button>
+      <button type="button" class="fonction" data-action="pourcent" aria-label="Pourcentage">%</button>
+      <button type="button" class="operateur" data-operateur="÷" aria-label="Diviser">÷</button>
+
+      <button type="button" data-chiffre="7">7</button>
+      <button type="button" data-chiffre="8">8</button>
+      <button type="button" data-chiffre="9">9</button>
+      <button type="button" class="operateur" data-operateur="×" aria-label="Multiplier">×</button>
+
+      <button type="button" data-chiffre="4">4</button>
+      <button type="button" data-chiffre="5">5</button>
+      <button type="button" data-chiffre="6">6</button>
+      <button type="button" class="operateur" data-operateur="−" aria-label="Soustraire">−</button>
+
+      <button type="button" data-chiffre="1">1</button>
+      <button type="button" data-chiffre="2">2</button>
+      <button type="button" data-chiffre="3">3</button>
+      <button type="button" class="operateur" data-operateur="+" aria-label="Additionner">+</button>
+
+      <button type="button" data-action="signe" aria-label="Changer le signe">±</button>
+      <button type="button" data-chiffre="0">0</button>
+      <button type="button" data-action="virgule" aria-label="Virgule">,</button>
+      <button type="button" class="egal" data-action="egal" aria-label="Égal">=</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
