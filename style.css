@@ -33,7 +33,12 @@ body {
   box-shadow: 0 8px 0 #1a2536, 0 24px 40px rgb(23 33 47 / 0.3);
 }
 
+.calculatrice.avance {
+  width: min(100%, 680px);
+}
+
 header {
+  gap: 10px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -47,7 +52,7 @@ h1 {
 }
 
 .solaire {
-  width: 110px;
+  width: 80px;
   height: 28px;
   border: 3px solid #111a27;
   border-radius: 3px;
@@ -85,9 +90,20 @@ h1 {
 }
 
 .clavier {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.touches {
+  flex: 1 1 260px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 12px;
+}
+
+.scientifique[hidden] {
+  display: none;
 }
 
 button {
@@ -118,3 +134,20 @@ button:focus-visible {
 .operateur { background: var(--operateur); }
 .effacer   { background: var(--effacer); color: #fff; }
 .egal      { background: #5cb270; }
+
+.scientifique button {
+  height: auto;
+  min-height: 44px;
+  font-size: 1.1rem;
+}
+
+.mode {
+  height: 32px;
+  margin-left: auto;
+  padding: 0 10px;
+  font-size: 0.85rem;
+}
+
+.mode[aria-pressed="true"] {
+  background: var(--operateur);
+}

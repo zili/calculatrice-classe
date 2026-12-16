@@ -10,6 +10,7 @@
   <main class="calculatrice">
     <header>
       <h1>Calculatrice</h1>
+      <button type="button" id="mode" class="mode" aria-pressed="false" aria-controls="scientifique">Scientifique</button>
       <!-- Petit panneau solaire décoratif -->
       <div class="solaire" aria-hidden="true"></div>
     </header>
@@ -20,30 +21,51 @@
     </div>
 
     <div id="clavier" class="clavier">
-      <button type="button" class="effacer" data-action="vider" aria-label="Tout effacer">AC</button>
-      <button type="button" class="fonction" data-action="retour" aria-label="Effacer le dernier chiffre">⌫</button>
-      <button type="button" class="fonction" data-action="pourcent" aria-label="Pourcentage">%</button>
-      <button type="button" class="operateur" data-operateur="÷" aria-label="Diviser">÷</button>
+      <div id="scientifique" class="touches scientifique" hidden>
+        <button type="button" class="fonction" data-action="ouvrir" aria-label="Parenthèse ouvrante">(</button>
+        <button type="button" class="fonction" data-action="fermer" aria-label="Parenthèse fermante">)</button>
+        <button type="button" class="fonction" data-constante="PI" aria-label="Pi">π</button>
+        <button type="button" class="fonction" data-constante="E" aria-label="Constante e">e</button>
+        <button type="button" class="fonction" data-fonction="sin">sin</button>
+        <button type="button" class="fonction" data-fonction="cos">cos</button>
+        <button type="button" class="fonction" data-fonction="tan">tan</button>
+        <button type="button" class="fonction" id="angle" data-action="angle">DEG</button>
+        <button type="button" class="fonction" data-fonction="ln" aria-label="Logarithme népérien">ln</button>
+        <button type="button" class="fonction" data-fonction="log" aria-label="Logarithme décimal">log</button>
+        <button type="button" class="fonction" data-fonction="racine" aria-label="Racine carrée">√</button>
+        <button type="button" class="fonction" data-fonction="factorielle" aria-label="Factorielle">n!</button>
+        <button type="button" class="fonction" data-fonction="carre" aria-label="Carré">x²</button>
+        <button type="button" class="fonction" data-operateur="^" aria-label="Puissance">xʸ</button>
+        <button type="button" class="fonction" data-fonction="inverse" aria-label="Inverse">1/x</button>
+        <button type="button" class="fonction" data-fonction="exp" aria-label="Exponentielle">eˣ</button>
+      </div>
 
-      <button type="button" data-chiffre="7">7</button>
-      <button type="button" data-chiffre="8">8</button>
-      <button type="button" data-chiffre="9">9</button>
-      <button type="button" class="operateur" data-operateur="×" aria-label="Multiplier">×</button>
+      <div class="touches">
+        <button type="button" class="effacer" data-action="vider" aria-label="Tout effacer">AC</button>
+        <button type="button" class="fonction" data-action="retour" aria-label="Effacer le dernier chiffre">⌫</button>
+        <button type="button" class="fonction" data-action="pourcent" aria-label="Pourcentage">%</button>
+        <button type="button" class="operateur" data-operateur="÷" aria-label="Diviser">÷</button>
 
-      <button type="button" data-chiffre="4">4</button>
-      <button type="button" data-chiffre="5">5</button>
-      <button type="button" data-chiffre="6">6</button>
-      <button type="button" class="operateur" data-operateur="−" aria-label="Soustraire">−</button>
+        <button type="button" data-chiffre="7">7</button>
+        <button type="button" data-chiffre="8">8</button>
+        <button type="button" data-chiffre="9">9</button>
+        <button type="button" class="operateur" data-operateur="×" aria-label="Multiplier">×</button>
 
-      <button type="button" data-chiffre="1">1</button>
-      <button type="button" data-chiffre="2">2</button>
-      <button type="button" data-chiffre="3">3</button>
-      <button type="button" class="operateur" data-operateur="+" aria-label="Additionner">+</button>
+        <button type="button" data-chiffre="4">4</button>
+        <button type="button" data-chiffre="5">5</button>
+        <button type="button" data-chiffre="6">6</button>
+        <button type="button" class="operateur" data-operateur="−" aria-label="Soustraire">−</button>
 
-      <button type="button" data-action="signe" aria-label="Changer le signe">±</button>
-      <button type="button" data-chiffre="0">0</button>
-      <button type="button" data-action="virgule" aria-label="Virgule">,</button>
-      <button type="button" class="egal" data-action="egal" aria-label="Égal">=</button>
+        <button type="button" data-chiffre="1">1</button>
+        <button type="button" data-chiffre="2">2</button>
+        <button type="button" data-chiffre="3">3</button>
+        <button type="button" class="operateur" data-operateur="+" aria-label="Additionner">+</button>
+
+        <button type="button" data-action="signe" aria-label="Changer le signe">±</button>
+        <button type="button" data-chiffre="0">0</button>
+        <button type="button" data-action="virgule" aria-label="Virgule">,</button>
+        <button type="button" class="egal" data-action="egal" aria-label="Égal">=</button>
+      </div>
     </div>
   </main>
 
